@@ -42,7 +42,6 @@ fundamentals:BIPC: partial history only; last fiscal_quarter_end 2025-06-30 (rec
 fundamentals:BIRK: partial history only; last fiscal_quarter_end 2025-12-31 (recent quarters not in EDGAR XBRL)
 fundamentals:BLSH: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BLTE: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
-fundamentals:BMA: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BMO: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
 fundamentals:BN: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:BNS: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
@@ -214,7 +213,6 @@ fundamentals:RTO: no quarterly XBRL financials in EDGAR companyfacts (annual 20-
 fundamentals:RY: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
 fundamentals:RYAAY: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:RYN: partial history only; last fiscal_quarter_end 2026-03-31 (recent quarters not in EDGAR XBRL)
-fundamentals:SA: partial history only; last fiscal_quarter_end 2023-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:SAN: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SAP: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SBLK: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -489,5 +487,6 @@ ticker_reuse:SPLS: removed SP500 member 'Staples' (removed 2017-09-18); Yahoo's 
 ticker_reuse:STI: removed SP500 member 'SunTrust Banks' (removed 2019-12-09); Yahoo's STI first traded 2022-05-02, after the removal: ticker reused
 ticker_reuse:TE: removed SP500 member 'TECO Energy' (removed 2016-07-01); Yahoo's TE first traded 2020-01-10, after the removal: ticker reused
 ticker_reuse:UTZ: Yahoo series now starts 2026-07-17 but data/UTZ.csv starts 2018-11-26; stored file kept, not overwritten
+ticker_reuse:VAL: Yahoo series now starts 2026-11-30 but data/VAL.csv starts 2021-05-03; stored file kept, not overwritten
 ticker_reuse:VIP: removed NDX member 'VimpelCom' (removed 2015-12-21); Yahoo now names VIP 'Vulcan Infrastructure and Power Inc.' (rename or reused ticker); not saved
 ticker_reuse:WBD: removed NDX member 'Warner Bros. Discovery' (removed 2026-10-09); Yahoo series starts 2026-10-05, long after it joined (2022-12-19): different listing
