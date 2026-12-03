@@ -1,5 +1,6 @@
 # Tickers that failed this update. No substitute data was used.
 
+AES: Yahoo history start moved; file not overwritten (see ticker_reuse)
 fundamentals:ABEV: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:ABVX: partial history only; last fiscal_quarter_end 2025-12-31 (recent quarters not in EDGAR XBRL)
 fundamentals:AEG: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -47,7 +48,6 @@ fundamentals:BN: partial history only; last fiscal_quarter_end 2025-06-30 (recen
 fundamentals:BNS: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
 fundamentals:BNTX: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BP: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
-fundamentals:BSBR: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BSP: no quarterly revenue/gross_profit/eps/net_income in EDGAR companyfacts
 fundamentals:BTE: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BTG: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -213,6 +213,7 @@ fundamentals:RTO: no quarterly XBRL financials in EDGAR companyfacts (annual 20-
 fundamentals:RY: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
 fundamentals:RYAAY: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:RYN: partial history only; last fiscal_quarter_end 2026-03-31 (recent quarters not in EDGAR XBRL)
+fundamentals:SA: partial history only; last fiscal_quarter_end 2023-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:SAN: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SAP: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SBLK: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -246,6 +247,7 @@ fundamentals:STNG: no quarterly XBRL financials in EDGAR companyfacts (annual 20
 fundamentals:SU: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SUZ: partial history only; last fiscal_quarter_end 2025-12-31 (recent quarters not in EDGAR XBRL)
 fundamentals:SVM: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
+fundamentals:TAC: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:TAK: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:TAL: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:TBBB: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -455,6 +457,7 @@ removed:XEC: SP500 member 'Cimarex Energy' removed 2020-03-03: Yahoo has no data
 removed:XL: SP500 member 'XL Group' removed 2018-09-14: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:XLNX: NDX member 'Xilinx' removed 2022-02-22: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:YHOO: NDX member 'Yahoo! Inc.' removed 2017-06-19: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
+ticker_reuse:AES: Yahoo series now starts 2026-12-03 but data/AES.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:AIV: removed SP500 member 'Aimco' (removed 2020-12-21); Yahoo now names AIV 'Apartment Investment and Management Company' (rename or reused ticker); not saved
 ticker_reuse:ANSS: removed SP500 member 'Ansys' (removed 2025-07-18); Yahoo's ANSS first traded 2026-11-23, after the removal: ticker reused
 ticker_reuse:APC: removed SP500 member 'Anadarko Petroleum' (removed 2019-08-09); Yahoo's APC first traded 2026-02-12, after the removal: ticker reused
