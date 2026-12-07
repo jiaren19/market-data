@@ -13,7 +13,6 @@ ADP,Automatic Data Processing,Industrials,both
 ADSK,Autodesk,Information Technology,both
 AEE,Ameren,Utilities,SP500
 AEP,American Electric Power,Utilities,both
-AES,AES Corporation,Utilities,SP500
 AFL,Aflac,Financials,SP500
 AIG,American International Group,Financials,SP500
 AIZ,Assurant,Financials,SP500
@@ -401,6 +400,7 @@ REGN,Regeneron Pharmaceuticals,Health Care,both
 RF,Regions Financial Corporation,Financials,SP500
 RJF,Raymond James Financial,Financials,SP500
 RKLB,Rocket Lab,Industrials,NDX
+RKT,Rocket Companies,Financials,SP500
 RL,Ralph Lauren Corporation,Consumer Discretionary,SP500
 RMD,ResMed,Health Care,SP500
 ROK,Rockwell Automation,Industrials,SP500
@@ -419,6 +419,7 @@ SJM,J.M. Smucker Company (The),Consumer Staples,SP500
 SKYD,Skydance,Communication Services,SP500
 SLB,Schlumberger,Energy,SP500
 SMCI,Supermicro,Information Technology,SP500
+SN,SharkNinja,Consumer Discretionary,SP500
 SNA,Snap-on,Industrials,SP500
 SNDK,Sandisk,Information Technology,both
 SNPS,Synopsys,Information Technology,both
@@ -442,7 +443,6 @@ SYY,Sysco,Consumer Staples,SP500
 T,AT&T,Communication Services,SP500
 TDG,TransDigm Group,Industrials,SP500
 TDY,Teledyne Technologies,Information Technology,SP500
-TECH,Bio-Techne,Health Care,SP500
 TEL,TE Connectivity,Information Technology,SP500
 TER,Teradyne,Information Technology,both
 TFC,Truist Financial,Financials,SP500

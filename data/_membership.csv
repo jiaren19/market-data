@@ -28,7 +28,7 @@ ADT,SP500,2012-10-01,2016-05-03,ADT,
 AEE,SP500,1991-09-19,,Ameren,date_added_from_current_table
 AEP,NDX,2020-12-21,,American Electric Power,
 AEP,SP500,1957-03-04,,American Electric Power,date_added_from_current_table
-AES,SP500,1998-10-02,,AES Corporation,date_added_from_current_table
+AES,SP500,,2026-12-02,AES Corporation,date_added_not_in_source_table
 AET,SP500,,2018-12-03,Aetna,date_added_not_in_source_table
 AFL,SP500,1999-05-28,,Aflac,date_added_from_current_table
 AGN,SP500,,2020-05-12,Allergan,date_added_not_in_source_table
@@ -749,6 +749,7 @@ RIG,SP500,2013-10-29,2017-07-26,Transocean,
 RIVN,NDX,2022-12-19,2023-06-20,Rivian Automotive,
 RJF,SP500,2017-03-20,,Raymond James Financial,
 RKLB,NDX,2026-06-22,,Rocket Lab,
+RKT,SP500,2026-12-04,,Rocket Companies,
 RL,SP500,2007-02-02,,Ralph Lauren Corporation,date_added_from_current_table
 RMD,SP500,2017-07-26,,ResMed,
 ROK,SP500,2000-03-12,,Rockwell Automation,date_added_from_current_table
@@ -787,6 +788,7 @@ SLB,SP500,1957-03-04,,Schlumberger,date_added_from_current_table
 SLG,SP500,2015-03-23,2021-03-22,SL Green Realty,
 SMCI,NDX,2024-07-22,2024-12-23,Supermicro,
 SMCI,SP500,2024-03-18,,Supermicro,
+SN,SP500,2026-12-02,,SharkNinja,
 SNA,SP500,1982-09-30,,Snap-on,date_added_from_current_table
 SNDK,NDX,2009-12-21,2016-03-16,SanDisk,
 SNDK,NDX,2026-04-20,,Sandisk,
@@ -835,7 +837,7 @@ TDG,SP500,2016-06-03,,TransDigm Group,
 TDY,SP500,2020-06-22,,Teledyne Technologies,
 TE,SP500,,2016-07-01,TECO Energy,date_added_not_in_source_table
 TEAM,NDX,2020-12-21,2026-04-20,Atlassian,
-TECH,SP500,2021-08-30,,Bio-Techne,
+TECH,SP500,2021-08-30,2026-12-04,Bio-Techne,
 TEG,SP500,,2015-07-01,Integrys Energy Group,date_added_not_in_source_table
 TEL,SP500,2011-10-14,,TE Connectivity,
 TER,NDX,2026-06-22,,Teradyne,
