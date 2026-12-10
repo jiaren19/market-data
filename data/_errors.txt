@@ -212,6 +212,7 @@ fundamentals:RTO: no quarterly XBRL financials in EDGAR companyfacts (annual 20-
 fundamentals:RY: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
 fundamentals:RYAAY: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:RYN: partial history only; last fiscal_quarter_end 2026-03-31 (recent quarters not in EDGAR XBRL)
+fundamentals:SA: partial history only; last fiscal_quarter_end 2023-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:SAN: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SAP: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SBLK: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
