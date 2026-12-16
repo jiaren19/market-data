@@ -415,7 +415,6 @@ removed:LLTC: SP500 member 'Linear Technology' removed 2017-03-13: Yahoo has no 
 removed:LM: SP500 member 'Legg Mason' removed 2016-12-02: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:LMCA: NDX member 'Liberty Media' removed 2016-06-20: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:LMCK: NDX member 'Liberty Media' removed 2016-06-20: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
-removed:LO: SP500 member 'Lorillard Tobacco Company' removed 2015-06-11: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:LVLT: SP500 member 'Level 3 Communications' removed 2017-10-13: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:MJN: SP500 member 'Mead Johnson' removed 2017-06-19: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:MNK: SP500 member 'Mallinckrodt' removed 2017-07-26: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
@@ -490,6 +489,7 @@ ticker_reuse:INFO: removed SP500 member 'IHS Markit' (removed 2022-03-02); Yahoo
 ticker_reuse:ITGR: Yahoo series now starts 2026-07-17 but data/ITGR.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:KVUE: removed SP500 member 'Kenvue' (removed 2026-10-30); Yahoo series starts 2026-10-30, long after it joined (2023-08-25): different listing
 ticker_reuse:LEG: removed SP500 member 'Leggett & Platt' (removed 2021-12-20); Yahoo's LEG first traded 2026-07-17, after the removal: ticker reused
+ticker_reuse:LO: removed SP500 member 'Lorillard Tobacco Company' (removed 2015-06-11); Yahoo's LO first traded 2026-12-15, after the removal: ticker reused
 ticker_reuse:NFX: removed SP500 member 'Newfield Exploration' (removed 2019-02-15); Yahoo's NFX first traded 2026-07-07, after the removal: ticker reused
 ticker_reuse:NWE: Yahoo series now starts 2026-11-13 but data/NWE.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:OGN: Yahoo series now starts 2026-12-10 but data/OGN.csv starts 2021-05-14; stored file kept, not overwritten
