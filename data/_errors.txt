@@ -1,5 +1,6 @@
 # Tickers that failed this update. No substitute data was used.
 
+_universe: Nasdaq screener failed, previous universe reused: The read operation timed out
 fundamentals:ABEV: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:ABVX: partial history only; last fiscal_quarter_end 2025-12-31 (recent quarters not in EDGAR XBRL)
 fundamentals:AEG: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -49,6 +50,7 @@ fundamentals:BN: no quarterly revenue/gross_profit/eps/net_income in EDGAR compa
 fundamentals:BNS: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
 fundamentals:BNTX: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BP: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
+fundamentals:BSBR: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BSP: no quarterly revenue/gross_profit/eps/net_income in EDGAR companyfacts
 fundamentals:BTE: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BTG: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -198,6 +200,7 @@ fundamentals:PBA: no quarterly XBRL financials in EDGAR companyfacts (annual 20-
 fundamentals:PBR: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:PDD: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:PHG: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
+fundamentals:PHVS: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:PLD: partial history only; last fiscal_quarter_end 2026-03-31 (recent quarters not in EDGAR XBRL)
 fundamentals:PONY: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:PPL: partial history only; last fiscal_quarter_end 2026-03-31 (recent quarters not in EDGAR XBRL)
@@ -247,6 +250,7 @@ fundamentals:STNG: no quarterly XBRL financials in EDGAR companyfacts (annual 20
 fundamentals:SU: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:SUZ: partial history only; last fiscal_quarter_end 2025-12-31 (recent quarters not in EDGAR XBRL)
 fundamentals:SVM: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
+fundamentals:TAC: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:TAK: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:TAL: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:TBBB: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -475,7 +479,7 @@ ticker_reuse:AIV: removed SP500 member 'Aimco' (removed 2020-12-21); Yahoo now n
 ticker_reuse:ANSS: removed SP500 member 'Ansys' (removed 2025-07-18); Yahoo's ANSS first traded 2026-11-23, after the removal: ticker reused
 ticker_reuse:APC: removed SP500 member 'Anadarko Petroleum' (removed 2019-08-09); Yahoo's APC first traded 2026-02-12, after the removal: ticker reused
 ticker_reuse:ATI: data/ATI.csv is the current listing 'ATI Inc. Common Stock'; its name does not match the removed SP500 member 'Allegheny Technologies' (removed 2015-07-02). Either a rename or a different company reusing the ticker: check before using this file for that spell
-ticker_reuse:BATRA: data/BATRA.csv is the current listing 'Atlanta Braves Holdings Inc. Series A Common Stock'; its name does not match the removed NDX member 'Liberty Media' (removed 2016-06-20). Either a rename or a different company reusing the ticker: check before using this file for that spell
+ticker_reuse:BATRA: removed NDX member 'Liberty Media' (removed 2016-06-20); Yahoo now names BATRA 'Atlanta Braves Holdings, Inc.' (rename or reused ticker); not saved
 ticker_reuse:BATRK: data/BATRK.csv is the current listing 'Atlanta Braves Holdings Inc. Series C Common Stock'; its name does not match the removed NDX member 'Liberty Media' (removed 2016-06-20). Either a rename or a different company reusing the ticker: check before using this file for that spell
 ticker_reuse:BBBY: removed SP500 member 'Bed Bath & Beyond' (removed 2017-07-26); Yahoo's BBBY first traded 2026-07-17, after the removal: ticker reused
 ticker_reuse:BIPC: Yahoo series now starts 2026-07-17 but data/BIPC.csv starts 2020-03-31; stored file kept, not overwritten
@@ -486,10 +490,10 @@ ticker_reuse:CSRA: removed SP500 member 'CSRA' (removed 2018-04-04); Yahoo's CSR
 ticker_reuse:DV: Yahoo series now starts 2026-11-27 but data/DV.csv starts 2021-04-21; stored file kept, not overwritten
 ticker_reuse:EMC: removed SP500 member 'EMC Corporation' (removed 2016-09-08); Yahoo's EMC first traded 2023-05-15, after the removal: ticker reused
 ticker_reuse:INFO: removed SP500 member 'IHS Markit' (removed 2022-03-02); Yahoo's INFO first traded 2024-10-10, after the removal: ticker reused
-ticker_reuse:ITGR: Yahoo series now starts 2026-07-17 but data/ITGR.csv starts 2015-01-02; stored file kept, not overwritten
+ticker_reuse:ITGR: Yahoo series now starts 2026-11-16 but data/ITGR.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:KVUE: removed SP500 member 'Kenvue' (removed 2026-10-30); Yahoo series starts 2026-10-30, long after it joined (2023-08-25): different listing
 ticker_reuse:LEG: removed SP500 member 'Leggett & Platt' (removed 2021-12-20); Yahoo's LEG first traded 2026-07-17, after the removal: ticker reused
-ticker_reuse:LO: removed SP500 member 'Lorillard Tobacco Company' (removed 2015-06-11); Yahoo's LO first traded 2026-12-15, after the removal: ticker reused
+ticker_reuse:LO: removed SP500 member 'Lorillard Tobacco Company' (removed 2015-06-11); Yahoo's LO first traded 2026-12-16, after the removal: ticker reused
 ticker_reuse:NFX: removed SP500 member 'Newfield Exploration' (removed 2019-02-15); Yahoo's NFX first traded 2026-07-07, after the removal: ticker reused
 ticker_reuse:NWE: Yahoo series now starts 2026-11-13 but data/NWE.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:OGN: Yahoo series now starts 2026-12-10 but data/OGN.csv starts 2021-05-14; stored file kept, not overwritten
