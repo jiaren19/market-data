@@ -490,10 +490,11 @@ ticker_reuse:CSRA: removed SP500 member 'CSRA' (removed 2018-04-04); Yahoo's CSR
 ticker_reuse:DV: Yahoo series now starts 2026-11-27 but data/DV.csv starts 2021-04-21; stored file kept, not overwritten
 ticker_reuse:EMC: removed SP500 member 'EMC Corporation' (removed 2016-09-08); Yahoo's EMC first traded 2023-05-15, after the removal: ticker reused
 ticker_reuse:INFO: removed SP500 member 'IHS Markit' (removed 2022-03-02); Yahoo's INFO first traded 2024-10-10, after the removal: ticker reused
+ticker_reuse:IRDM: Yahoo series now starts 2026-12-16 but data/IRDM.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:ITGR: Yahoo series now starts 2026-11-16 but data/ITGR.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:KVUE: removed SP500 member 'Kenvue' (removed 2026-10-30); Yahoo series starts 2026-10-30, long after it joined (2023-08-25): different listing
 ticker_reuse:LEG: removed SP500 member 'Leggett & Platt' (removed 2021-12-20); Yahoo's LEG first traded 2026-07-17, after the removal: ticker reused
-ticker_reuse:LO: removed SP500 member 'Lorillard Tobacco Company' (removed 2015-06-11); Yahoo's LO first traded 2026-12-16, after the removal: ticker reused
+ticker_reuse:LO: removed SP500 member 'Lorillard Tobacco Company' (removed 2015-06-11); Yahoo's LO first traded 2026-12-15, after the removal: ticker reused
 ticker_reuse:NFX: removed SP500 member 'Newfield Exploration' (removed 2019-02-15); Yahoo's NFX first traded 2026-07-07, after the removal: ticker reused
 ticker_reuse:NWE: Yahoo series now starts 2026-11-13 but data/NWE.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:OGN: Yahoo series now starts 2026-12-10 but data/OGN.csv starts 2021-05-14; stored file kept, not overwritten
