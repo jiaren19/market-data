@@ -12,6 +12,7 @@ fundamentals:AGI: no quarterly XBRL financials in EDGAR companyfacts (annual 20-
 fundamentals:ALC: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:ALM: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:AMX: partial history only; last fiscal_quarter_end 2025-09-30 (recent quarters not in EDGAR XBRL)
+fundamentals:ANT: no quarterly revenue/gross_profit/eps/net_income in EDGAR companyfacts
 fundamentals:AQN: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:ARGX: partial history only; last fiscal_quarter_end 2022-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:ARIS: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -323,19 +324,9 @@ membership:26: SP500 1997-06-17 add CCR (Countrywide Credit Industries): no late
 membership:27: SP500 1994-09-30 add NCC (National City): no later removal or current membership found under this ticker/name; spell omitted
 membership:28: SP500 1994-09-30 remove MCK: already open from a later event; kept later spell
 membership:29: SP500 1976-07-01 add BUD (Anheuser Busch): no later removal or current membership found under this ticker/name; spell omitted
-membership:30: NDX 2026-12-21 add ANT (Anthropic): no later removal or current membership found under this ticker/name; spell omitted
-membership:31: NDX 2026-12-21 add GM (General Motors): no later removal or current membership found under this ticker/name; spell omitted
-membership:32: NDX 2026-12-21 add HLT (Hilton Worldwide Holdings): no later removal or current membership found under this ticker/name; spell omitted
-membership:33: NDX 2026-12-21 add KMB (Kimberly-Clark): no later removal or current membership found under this ticker/name; spell omitted
-membership:34: NDX 2026-12-21 add MDLN (Medline): no later removal or current membership found under this ticker/name; spell omitted
-membership:35: NDX 2026-12-21 remove ALNY: already open from a later event; kept later spell
-membership:36: NDX 2026-12-21 remove CRWV: already open from a later event; kept later spell
-membership:37: NDX 2026-12-21 remove DXCM: already open from a later event; kept later spell
-membership:38: NDX 2026-12-21 remove MCHP: already open from a later event; kept later spell
-membership:39: NDX 2026-12-21 remove ODFL: already open from a later event; kept later spell
-membership:40: NDX 2012-07-23 add KFT (Kraft Foods): no later removal or current membership found under this ticker/name; spell omitted
-membership:41: NDX 2009-10-29 add PCLN (Priceline.com): no later removal or current membership found under this ticker/name; spell omitted
-membership:42: NDX 2009-01-20 add NWSA (News Corporation Class A): no later removal or current membership found under this ticker/name; spell omitted
+membership:30: NDX 2012-07-23 add KFT (Kraft Foods): no later removal or current membership found under this ticker/name; spell omitted
+membership:31: NDX 2009-10-29 add PCLN (Priceline.com): no later removal or current membership found under this ticker/name; spell omitted
+membership:32: NDX 2009-01-20 add NWSA (News Corporation Class A): no later removal or current membership found under this ticker/name; spell omitted
 removed:ABMD: SP500 member 'Abiomed' removed 2022-12-22: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:ACE: SP500 member 'Chubb' removed 2016-01-19: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
 removed:ADS: SP500 member 'Alliance Data Systems' removed 2020-06-22: Yahoo has no data (HTTP 404 Not Found ({"chart":{"result":null,"error":{"code":"Not Found","description":"No data found, symbol may be deli)
@@ -482,7 +473,7 @@ ticker_reuse:ATI: data/ATI.csv is the current listing 'ATI Inc. Common Stock'; i
 ticker_reuse:BATRA: removed NDX member 'Liberty Media' (removed 2016-06-20); Yahoo now names BATRA 'Atlanta Braves Holdings, Inc.' (rename or reused ticker); not saved
 ticker_reuse:BATRK: data/BATRK.csv is the current listing 'Atlanta Braves Holdings Inc. Series C Common Stock'; its name does not match the removed NDX member 'Liberty Media' (removed 2016-06-20). Either a rename or a different company reusing the ticker: check before using this file for that spell
 ticker_reuse:BBBY: removed SP500 member 'Bed Bath & Beyond' (removed 2017-07-26); Yahoo's BBBY first traded 2026-07-17, after the removal: ticker reused
-ticker_reuse:BIPC: Yahoo series now starts 2026-07-17 but data/BIPC.csv starts 2020-03-31; stored file kept, not overwritten
+ticker_reuse:BIPC: Yahoo series now starts 2026-11-20 but data/BIPC.csv starts 2020-03-31; stored file kept, not overwritten
 ticker_reuse:BKH: Yahoo series now starts 2026-11-13 but data/BKH.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:CAM: removed SP500 member 'Cameron International' (removed 2016-04-04); Yahoo's CAM first traded 2025-10-06, after the removal: ticker reused
 ticker_reuse:CNX: data/CNX.csv is the current listing 'CNX Resources Corporation Common Stock'; its name does not match the removed SP500 member 'Consol Energy' (removed 2016-03-04). Either a rename or a different company reusing the ticker: check before using this file for that spell
@@ -510,7 +501,7 @@ ticker_reuse:SPLS: removed SP500 member 'Staples' (removed 2017-09-18); Yahoo's 
 ticker_reuse:STI: removed SP500 member 'SunTrust Banks' (removed 2019-12-09); Yahoo's STI first traded 2022-05-02, after the removal: ticker reused
 ticker_reuse:TE: removed SP500 member 'TECO Energy' (removed 2016-07-01); Yahoo's TE first traded 2020-01-10, after the removal: ticker reused
 ticker_reuse:TECH: Yahoo series now starts 2026-12-01 but data/TECH.csv starts 2015-01-02; stored file kept, not overwritten
-ticker_reuse:UTZ: Yahoo series now starts 2026-07-17 but data/UTZ.csv starts 2018-11-26; stored file kept, not overwritten
+ticker_reuse:UTZ: Yahoo series now starts 2026-11-19 but data/UTZ.csv starts 2018-11-26; stored file kept, not overwritten
 ticker_reuse:VAL: Yahoo series now starts 2026-11-30 but data/VAL.csv starts 2021-05-03; stored file kept, not overwritten
 ticker_reuse:VIP: removed NDX member 'VimpelCom' (removed 2015-12-21); Yahoo now names VIP 'Vulcan Infrastructure and Power Inc.' (rename or reused ticker); not saved
 ticker_reuse:WBD: removed NDX member 'Warner Bros. Discovery' (removed 2026-10-09); Yahoo series starts 2026-10-05, long after it joined (2022-12-19): different listing

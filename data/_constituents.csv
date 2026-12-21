@@ -23,7 +23,6 @@ ALB,Albemarle Corporation,Materials,SP500
 ALGN,Align Technology,Health Care,SP500
 ALL,Allstate,Financials,SP500
 ALLE,Allegion,Industrials,SP500
-ALNY,Alnylam Pharmaceuticals,Health Care,NDX
 AMAT,Applied Materials,Information Technology,both
 AMCR,Amcor,Materials,SP500
 AMD,Advanced Micro Devices,Information Technology,both
@@ -33,6 +32,7 @@ AMP,Ameriprise Financial,Financials,SP500
 AMT,American Tower,Real Estate,SP500
 AMZN,Amazon,Consumer Discretionary,both
 ANET,Arista Networks,Information Technology,SP500
+ANT,Anthropic,Technology,NDX
 AON,Aon plc,Financials,SP500
 AOS,A. O. Smith,Industrials,SP500
 APA,APA Corporation,Energy,SP500
@@ -119,7 +119,6 @@ CRH,CRH plc,Materials,SP500
 CRL,Charles River Laboratories,Health Care,SP500
 CRM,Salesforce,Information Technology,SP500
 CRWD,CrowdStrike,Information Technology,both
-CRWV,CoreWeave,Technology,NDX
 CSCO,Cisco,Information Technology,both
 CSGP,CoStar Group,Real Estate,SP500
 CSX,CSX Corporation,Industrials,both
@@ -152,7 +151,7 @@ DTE,DTE Energy,Utilities,SP500
 DUK,Duke Energy,Utilities,SP500
 DVA,DaVita,Health Care,SP500
 DVN,Devon Energy,Energy,SP500
-DXCM,Dexcom,Health Care,both
+DXCM,Dexcom,Health Care,SP500
 EBAY,eBay Inc.,Consumer Discretionary,SP500
 ECHO,EchoStar,Communication Services,SP500
 ECL,Ecolab,Materials,SP500
@@ -212,7 +211,7 @@ GILD,Gilead Sciences,Health Care,both
 GIS,General Mills,Consumer Staples,SP500
 GL,Globe Life,Financials,SP500
 GLW,Corning Inc.,Information Technology,SP500
-GM,General Motors,Consumer Discretionary,SP500
+GM,General Motors,Consumer Discretionary,both
 GNRC,Generac,Industrials,SP500
 GOOG,Alphabet Inc. (Class C),Communication Services,both
 GOOGL,Alphabet Inc. (Class A),Communication Services,both
@@ -228,7 +227,7 @@ HCA,HCA Healthcare,Health Care,SP500
 HD,Home Depot (The),Consumer Discretionary,SP500
 HIG,Hartford (The),Financials,SP500
 HII,Huntington Ingalls Industries,Industrials,SP500
-HLT,Hilton Worldwide,Consumer Discretionary,SP500
+HLT,Hilton Worldwide,Consumer Discretionary,both
 HON,Honeywell Technologies,Industrials,both
 HONA,Honeywell Aerospace,Industrials,both
 HOOD,Robinhood Markets,Financials,SP500
@@ -274,7 +273,7 @@ KHC,Kraft Heinz,Consumer Staples,SP500
 KIM,Kimco Realty,Real Estate,SP500
 KKR,KKR & Co.,Financials,SP500
 KLAC,KLA Corporation,Information Technology,both
-KMB,Kimberly-Clark,Consumer Staples,SP500
+KMB,Kimberly-Clark,Consumer Staples,both
 KMI,Kinder Morgan,Energy,SP500
 KO,Coca-Cola Company (The),Consumer Staples,SP500
 KR,Kroger,Consumer Staples,SP500
@@ -301,9 +300,10 @@ MAA,Mid-America Apartment Communities,Real Estate,SP500
 MAR,Marriott International,Consumer Discretionary,both
 MAS,Masco,Industrials,SP500
 MCD,McDonald's,Consumer Discretionary,SP500
-MCHP,Microchip Technology,Information Technology,both
+MCHP,Microchip Technology,Information Technology,SP500
 MCK,McKesson,Health Care,SP500
 MCO,Moody's Corporation,Financials,SP500
+MDLN,Medline Inc.,Health Care,NDX
 MDLZ,Mondelez International,Consumer Staples,both
 MDT,Medtronic,Health Care,SP500
 MELI,Mercado Libre,Consumer Discretionary,NDX
@@ -352,7 +352,7 @@ NWS,News Corp (Class B),Communication Services,SP500
 NWSA,News Corp (Class A),Communication Services,SP500
 NXPI,NXP Semiconductors,Information Technology,both
 O,Realty Income,Real Estate,SP500
-ODFL,Old Dominion,Industrials,both
+ODFL,Old Dominion,Industrials,SP500
 OKE,Oneok,Energy,SP500
 OKTA,"Okta, Inc.",Information Technology,SP500
 OMC,Omnicom Group,Communication Services,SP500

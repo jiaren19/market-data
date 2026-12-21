@@ -45,7 +45,7 @@ ALGN,SP500,2017-06-19,,Align Technology,
 ALK,SP500,2016-05-13,2023-12-18,Alaska Air Group,
 ALL,SP500,1995-07-13,,Allstate,date_added_from_current_table
 ALLE,SP500,2013-12-02,,Allegion,
-ALNY,NDX,2025-12-22,,Alnylam Pharmaceuticals,
+ALNY,NDX,2025-12-22,2026-12-21,Alnylam Pharmaceuticals,
 ALTR,NDX,,2015-10-07,Altera,date_added_not_in_source_table
 ALTR,SP500,,2015-12-29,Altera,date_added_not_in_source_table
 ALXN,NDX,2011-04-04,2021-07-21,Alexion Pharmaceuticals,
@@ -69,6 +69,7 @@ ANDV,SP500,,2018-10-01,Andeavor,date_added_not_in_source_table
 ANET,SP500,2018-08-28,,Arista Networks,
 ANSS,NDX,2019-12-23,2025-07-17,Ansys,
 ANSS,SP500,2017-06-19,2025-07-18,Ansys,
+ANT,NDX,2026-12-21,,Anthropic,
 AON,SP500,1996-04-23,,Aon plc,date_added_from_current_table
 AOS,SP500,2017-07-26,,A. O. Smith,
 APA,SP500,1997-07-28,,APA Corporation,date_added_from_current_table
@@ -220,7 +221,7 @@ CRL,SP500,2021-05-14,,Charles River Laboratories,
 CRM,SP500,2008-09-12,,Salesforce,
 CRWD,NDX,2021-08-26,,CrowdStrike,
 CRWD,SP500,2024-06-24,,CrowdStrike,
-CRWV,NDX,2026-06-22,,CoreWeave,
+CRWV,NDX,2026-06-22,2026-12-21,CoreWeave,
 CSC,SP500,,2015-12-01,Computer Sciences Corporation,date_added_not_in_source_table
 CSCO,NDX,,,Cisco,date_added_not_in_source_table
 CSCO,SP500,1993-12-01,,Cisco,date_added_from_current_table
@@ -246,7 +247,7 @@ CVS,SP500,1957-03-04,,CVS Health,date_added_from_current_table
 CVX,SP500,1957-03-04,,Chevron Corporation,date_added_from_current_table
 CXO,SP500,2016-02-22,2021-01-21,Concho Resources,
 CZR,SP500,2021-03-22,2025-09-22,Caesars Entertainment,
-D,SP500,,,Dominion Energy,current_table_date_added_2016-11-30_contradicted_fja05680_member_since_2015-01-07_or_earlier
+D,SP500,2016-11-30,,Dominion Energy,date_added_from_current_table
 DAL,SP500,2013-09-10,,Delta Air Lines,
 DASH,NDX,2023-12-18,,DoorDash,
 DASH,SP500,2025-03-24,,DoorDash,
@@ -293,7 +294,7 @@ DVA,SP500,2008-07-31,,DaVita,date_added_from_current_table
 DVN,SP500,2000-08-30,,Devon Energy,date_added_from_current_table
 DWDP,SP500,2017-09-01,2019-06-03,DuPont,
 DXC,SP500,2017-04-04,2023-10-03,DXC Technology,
-DXCM,NDX,2020-04-20,,DexCom,
+DXCM,NDX,2020-04-20,2026-12-21,DexCom,
 DXCM,SP500,2020-05-12,,Dexcom,
 EA,NDX,2014-12-22,2026-08-04,Electronic Arts,
 EA,SP500,,2026-08-05,Electronic Arts,date_added_not_in_source_table
@@ -398,6 +399,7 @@ GILD,SP500,2004-07-01,,Gilead Sciences,date_added_from_current_table
 GIS,SP500,1957-03-04,,General Mills,date_added_from_current_table
 GL,SP500,1989-04-30,,Globe Life,date_added_from_current_table
 GLW,SP500,1995-02-27,,Corning Inc.,date_added_from_current_table
+GM,NDX,2026-12-21,,General Motors,
 GM,SP500,2013-06-06,,General Motors,
 GMCR,NDX,2013-08-22,2015-12-21,Keurig Green Mountain,
 GMCR,SP500,2014-03-21,2016-03-07,Keurig Green Mountain,
@@ -429,6 +431,7 @@ HES,SP500,,2025-07-23,Hess Corporation,date_added_not_in_source_table
 HFC,SP500,2018-06-18,2021-06-04,HollyFrontier,
 HIG,SP500,1957-03-04,,Hartford (The),date_added_from_current_table
 HII,SP500,2018-01-03,,Huntington Ingalls Industries,
+HLT,NDX,2026-12-21,,Hilton Worldwide,
 HLT,SP500,2017-06-19,,Hilton Worldwide,
 HOG,SP500,,2020-06-22,Harley-Davidson,date_added_not_in_source_table
 HOLX,NDX,2016-12-19,2018-12-24,Hologic,
@@ -507,6 +510,7 @@ KKR,SP500,2024-06-24,,KKR & Co.,
 KLAC,NDX,,2016-02-16,KLA-Tencor,date_added_not_in_source_table
 KLAC,NDX,2016-12-19,,KLA Corporation,
 KLAC,SP500,1997-09-30,,KLA Corporation,date_added_from_current_table
+KMB,NDX,2026-12-21,,Kimberly-Clark,
 KMB,SP500,1957-03-04,,Kimberly-Clark,date_added_from_current_table
 KMI,SP500,2012-05-17,,Kinder Morgan,current_table_date_added:2012-05-25
 KMX,SP500,2010-06-28,2025-10-31,CarMax,
@@ -568,11 +572,12 @@ MAT,NDX,2009-12-21,2017-10-23,Mattel,
 MAT,SP500,,2019-06-07,Mattel,date_added_not_in_source_table
 MBC,SP500,2022-12-15,2022-12-19,MasterBrand,
 MCD,SP500,1970-06-30,,McDonald's,date_added_from_current_table
-MCHP,NDX,2016-07-18,,Microchip Technology,
+MCHP,NDX,2016-07-18,2026-12-21,Microchip Technology,
 MCHP,SP500,2007-09-07,,Microchip Technology,date_added_from_current_table
 MCK,SP500,1999-01-13,,McKesson,date_added_from_current_table
 MCO,SP500,1998-07-01,,Moody's Corporation,date_added_from_current_table
 MDB,NDX,2023-12-18,2025-05-19,MongoDB,
+MDLN,NDX,2026-12-21,,Medline Inc.,
 MDLZ,NDX,,,Mondelez International,date_added_not_in_source_table
 MDLZ,SP500,2012-10-02,,Mondelez International,
 MDT,SP500,1986-10-31,,Medtronic,date_added_from_current_table
@@ -661,7 +666,7 @@ NXPI,NDX,2013-12-23,2017-02-07,NXP Semiconductors,
 NXPI,NDX,2018-11-05,,NXP Semiconductors,
 NXPI,SP500,2021-03-22,,NXP Semiconductors,
 O,SP500,2015-04-07,,Realty Income,
-ODFL,NDX,2022-01-24,,Old Dominion Freight Line,
+ODFL,NDX,2022-01-24,2026-12-21,Old Dominion Freight Line,
 ODFL,SP500,2019-12-09,,Old Dominion,
 OGN,SP500,2021-06-03,2023-10-18,Organon & Co.,
 OI,SP500,2008-12-31,2016-12-02,Owens-Illinois,
@@ -810,7 +815,7 @@ SPLS,NDX,,2015-12-21,Staples,date_added_not_in_source_table
 SPLS,SP500,,2017-09-18,Staples,date_added_not_in_source_table
 SRCL,NDX,2007-12-24,2016-12-19,Stericycle,
 SRCL,SP500,,2018-12-03,Stericycle,date_added_not_in_source_table
-SRE,SP500,,,Sempra,current_table_date_added_2017-03-17_contradicted_fja05680_member_since_2015-01-07_or_earlier
+SRE,SP500,2017-03-17,,Sempra,date_added_from_current_table
 STE,SP500,2019-12-23,,Steris,
 STI,SP500,,2019-12-09,SunTrust Banks,date_added_not_in_source_table
 STJ,SP500,,2017-01-05,St Jude Medical,date_added_not_in_source_table
@@ -862,7 +867,7 @@ TRI,NDX,2025-07-28,,Thomson Reuters,
 TRIP,NDX,2013-12-23,2017-04-24,TripAdvisor,
 TRIP,SP500,2011-12-20,2019-12-23,TripAdvisor,
 TRMB,SP500,2021-01-21,,Trimble Inc.,
-TROW,SP500,,,T. Rowe Price,current_table_date_added_2019-07-29_contradicted_fja05680_member_since_2015-01-07_or_earlier
+TROW,SP500,2019-07-29,,T. Rowe Price,date_added_from_current_table
 TRV,SP500,2002-08-21,,Travelers Companies (The),date_added_from_current_table
 TSCO,NDX,2013-12-23,2017-12-18,Tractor Supply,
 TSCO,SP500,2014-01-24,,Tractor Supply,
