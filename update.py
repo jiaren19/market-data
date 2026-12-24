@@ -486,29 +486,54 @@ def read_csv_lines(path: Path) -> dict[str, list[str]]:
     return out
 
 
+def _ohlc_valid(row: list[str]) -> bool:
+    """True if open, high, low and close are all present and numeric."""
+    if len(row) < 5:
+        return False
+    for cell in row[1:5]:
+        if cell is None or cell == "":
+            return False
+        try:
+            v = float(cell)
+        except ValueError:
+            return False
+        if v != v:
+            return False
+    return True
+
+
 def write_csv(path: Path, rows: list[dict]) -> str:
-    """Write bars. Yahoo re-derives adj_close each request, so the last digits jitter
+    """Merge newly fetched bars into the bars already stored, keyed by date.
+
+    The file is never rebuilt from the Yahoo response alone. Every stored row is
+    kept unless Yahoo returns a valid bar (open, high, low and close all present)
+    for that same date, which then replaces it. So if Yahoo temporarily returns a
+    null close for a session, or leaves a session out, in the middle or at the end
+    of the history, the stored bar for that date is not deleted. A stored row
+    whose own OHLC is incomplete may be replaced by any fetched bar for that date.
+    Yahoo re-derives adj_close each request, so the last digits jitter
     (relative ~1e-7) between runs. A cell whose new value is within 1e-6 relative of
     the value already stored keeps the stored text, so git only sees real changes
-    (new bars, dividend/split re-adjustments, corrected volumes)."""
+    (new bars, dividend/split re-adjustments, corrected volumes). Rows are written
+    in ascending date order, one row per date. Returns the last written date."""
     old = read_csv_lines(path)
+    merged: dict[str, list[str]] = dict(old)
+    for r in rows:
+        new = _format_row(r)
+        d = new[0]
+        prev = old.get(d)
+        if prev is not None and _ohlc_valid(prev) and not _ohlc_valid(new):
+            continue  # fetched bar incomplete: keep the stored valid bar
+        if prev is not None and prev != new and _same_within_tol(prev, new):
+            new = prev
+        merged[d] = new
     tmp = path.with_suffix(path.suffix + ".tmp")
+    last_written = ""
     with tmp.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(CSV_HEADER)
-        for r in rows:
-            new = _format_row(r)
-            prev = old.get(new[0])
-            if prev is not None and prev != new and _same_within_tol(prev, new):
-                new = prev
-            w.writerow(new)
-        # Yahoo sometimes returns a null close for the latest session for a while
-        # after the close. Keep bars already stored that are newer than the last
-        # bar Yahoo returned this time, instead of deleting them.
-        last_new = rows[-1]["date"] if rows else ""
-        last_written = last_new
-        for d in sorted(k for k in old if k > last_new):
-            w.writerow(old[d])
+        for d in sorted(merged):
+            w.writerow(merged[d])
             last_written = d
     tmp.replace(path)
     return last_written
@@ -825,8 +850,8 @@ Daily public market-data snapshot for research. Daily bars come from the Yahoo F
 - `volume` is left blank when Yahoo does not provide it (some indices).
 - Rows with a missing close are dropped. No interpolated or filled values.
 - Yahoo recomputes `adj_close` on every request, so its last digits jitter (about 1e-7 relative) from run to run. When a newly fetched value is within 1e-6 relative of the stored value, the stored text is kept, so git diffs show only real changes (new bars, dividend or split re-adjustments, corrected volume).
-- Yahoo sometimes returns a null close for the most recent session for a few hours. A bar already stored that is newer than Yahoo's latest returned bar is kept rather than deleted.
-- `adj_close` 每次抓都會有極小的浮點誤差（約千萬分之一），誤差在百萬分之一以內就沿用原值，避免整個檔案每天被改寫；Yahoo 偶爾暫時把最新一天的收盤給成空值，已存的那一天不會被刪。
+- Each update merges the fetched bars into the stored file by date. A stored bar is only replaced when Yahoo returns a valid bar (open, high, low and close) for the same date, and is never deleted because Yahoo temporarily returns a null close or leaves that session out, whether in the middle or at the end of the history.
+- `adj_close` 每次抓都會有極小的浮點誤差（約千萬分之一），誤差在百萬分之一以內就沿用原值，避免整個檔案每天被改寫；每次更新都按日期把新抓的資料合併進已存的檔案；只有 Yahoo 對同一天回傳有效的開高低收，才會取代已存的那一天。Yahoo 暫時把某一天（不論在歷史中間或最後）的收盤給成空值或漏掉那一天，已存的日線都不會被刪。
 
 ## Fundamentals / 季度財報
 
