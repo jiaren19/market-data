@@ -35,7 +35,6 @@ fundamentals:BCE: partial history only; last fiscal_quarter_end 2025-06-30 (rece
 fundamentals:BCS: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BEKE: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BEP: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
-fundamentals:BEPC: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:BHP: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BIDU: partial history only; last fiscal_quarter_end 2018-09-30 (recent quarters not in EDGAR XBRL)
 fundamentals:BILI: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
@@ -469,6 +468,7 @@ ticker_reuse:ATI: data/ATI.csv is the current listing 'ATI Inc. Common Stock'; i
 ticker_reuse:BATRA: removed NDX member 'Liberty Media' (removed 2016-06-20); Yahoo now names BATRA 'Atlanta Braves Holdings, Inc.' (rename or reused ticker); not saved
 ticker_reuse:BATRK: data/BATRK.csv is the current listing 'Atlanta Braves Holdings Inc. Series C Common Stock'; its name does not match the removed NDX member 'Liberty Media' (removed 2016-06-20). Either a rename or a different company reusing the ticker: check before using this file for that spell
 ticker_reuse:BBBY: removed SP500 member 'Bed Bath & Beyond' (removed 2017-07-26); Yahoo's BBBY first traded 2026-07-17, after the removal: ticker reused
+ticker_reuse:BEPC: Yahoo series now starts 2026-12-23 but data/BEPC.csv starts 2020-07-24; stored file kept, not overwritten
 ticker_reuse:BIPC: Yahoo series now starts 2026-11-20 but data/BIPC.csv starts 2020-03-31; stored file kept, not overwritten
 ticker_reuse:BKH: Yahoo series now starts 2026-11-13 but data/BKH.csv starts 2015-01-02; stored file kept, not overwritten
 ticker_reuse:CAM: removed SP500 member 'Cameron International' (removed 2016-04-04); Yahoo's CAM first traded 2025-10-06, after the removal: ticker reused
