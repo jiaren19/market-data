@@ -35,6 +35,7 @@ fundamentals:BCE: partial history only; last fiscal_quarter_end 2025-06-30 (rece
 fundamentals:BCS: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BEKE: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BEP: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
+fundamentals:BEPC: partial history only; last fiscal_quarter_end 2025-06-30 (recent quarters not in EDGAR XBRL)
 fundamentals:BHP: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BIDU: partial history only; last fiscal_quarter_end 2018-09-30 (recent quarters not in EDGAR XBRL)
 fundamentals:BILI: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)

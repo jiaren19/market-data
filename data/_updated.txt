@@ -1,13 +1,13 @@
-updated_utc: 2026-12-24 22:45:08 UTC
-updated_asia_kuala_lumpur: 2026-12-25 06:45:08 Asia/Kuala_Lumpur
+updated_utc: 2026-12-25 22:47:45 UTC
+updated_asia_kuala_lumpur: 2026-12-26 06:47:45 Asia/Kuala_Lumpur
 asia_updated_utc: 2026-12-25 07:23:46 UTC
 asia_updated_asia_kuala_lumpur: 2026-12-25 15:23:46 Asia/Kuala_Lumpur
-fundamentals_rows: 67212
+fundamentals_rows: 67265
 fundamentals_symbols_failed: 193
-fundamentals_symbols_ok: 1702
+fundamentals_symbols_ok: 1704
 fundamentals_source: SEC EDGAR companyfacts XBRL (values) + 8-K Item 2.02 / 6-K filing dates (report_date)
-fundamentals_updated_asia_kuala_lumpur: 2026-12-25 06:49:15 Asia/Kuala_Lumpur
-fundamentals_updated_utc: 2026-12-24 22:49:15 UTC
+fundamentals_updated_asia_kuala_lumpur: 2026-12-26 06:51:44 Asia/Kuala_Lumpur
+fundamentals_updated_utc: 2026-12-25 22:51:44 UTC
 source: Yahoo Finance chart API
 history_start: 2015-01-01
 tickers_ok: 1950
@@ -18,7 +18,7 @@ universe_as_of_utc: screener failed this run; _universe.csv rescored from previo
 universe_source: Nasdaq stock screener API (symbol, name, sector, market cap); 63-day average close*volume from Yahoo bars
 universe_filter: market_cap >= 2000000000 USD and avg_dollar_volume_63d >= 20000000 USD; common stock, ADRs and LP common units; preferreds, notes, warrants, rights, units, SPACs, funds excluded
 universe_size: 1780
-universe_candidates: 1782
+universe_candidates: 1780
 membership_rows_sp500: 762
 membership_rows_ndx: 231
 membership_source: Wikipedia Historical components of the S&P 500 / of the Nasdaq-100 + current constituent lists; fja05680/sp500 cross-check
