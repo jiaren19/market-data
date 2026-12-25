@@ -1,7 +1,7 @@
 updated_utc: 2026-12-24 22:45:08 UTC
 updated_asia_kuala_lumpur: 2026-12-25 06:45:08 Asia/Kuala_Lumpur
-asia_updated_utc: 2026-12-24 07:18:06 UTC
-asia_updated_asia_kuala_lumpur: 2026-12-24 15:18:06 Asia/Kuala_Lumpur
+asia_updated_utc: 2026-12-25 07:23:46 UTC
+asia_updated_asia_kuala_lumpur: 2026-12-25 15:23:46 Asia/Kuala_Lumpur
 fundamentals_rows: 67212
 fundamentals_symbols_failed: 193
 fundamentals_symbols_ok: 1702
@@ -34,12 +34,12 @@ removed_members_not_saved: 161
 2330.TW 2026-12-24
 2408.TW 2026-12-24
 2454.TW 2026-12-24
-285A.T 2026-12-24
+285A.T 2026-12-25
 3711.TW 2026-12-24
-6146.T 2026-12-24
-6857.T 2026-12-24
-6920.T 2026-12-24
-8035.T 2026-12-24
+6146.T 2026-12-25
+6857.T 2026-12-25
+6920.T 2026-12-25
+8035.T 2026-12-25
 A 2026-12-24
 AA 2026-12-24
 AAL 2026-12-24
@@ -333,7 +333,7 @@ BSBR 2026-12-24
 BSP 2026-12-24
 BSX 2026-12-24
 BSY 2026-12-24
-BTC-USD 2026-12-24
+BTC-USD 2026-12-25
 BTE 2026-12-24
 BTG 2026-12-24
 BTI 2026-12-24
@@ -1986,7 +1986,7 @@ ZTS 2026-12-24
 ZWS 2026-12-24
 ZYME 2026-12-24
 ^KS11 2026-12-24
-^N225 2026-12-24
+^N225 2026-12-25
 ^TNX 2026-12-24
 ^TWII 2026-12-24
 ^VIX 2026-12-24
