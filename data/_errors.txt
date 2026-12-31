@@ -45,6 +45,7 @@ fundamentals:BIRK: partial history only; last fiscal_quarter_end 2025-12-31 (rec
 fundamentals:BKH: no CIK in SEC company_tickers
 fundamentals:BLSH: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BLTE: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
+fundamentals:BMA: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:BMO: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
 fundamentals:BN: no quarterly revenue/gross_profit/eps/net_income in EDGAR companyfacts
 fundamentals:BNS: partial history only; last fiscal_quarter_end 2026-01-31 (recent quarters not in EDGAR XBRL)
@@ -89,6 +90,7 @@ fundamentals:DSGX: partial history only; last fiscal_quarter_end 2025-07-31 (rec
 fundamentals:DTE: partial history only; last fiscal_quarter_end 2026-03-31 (recent quarters not in EDGAR XBRL)
 fundamentals:DUK: partial history only; last fiscal_quarter_end 2026-03-31 (recent quarters not in EDGAR XBRL)
 fundamentals:DV: no CIK in SEC company_tickers
+fundamentals:E: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:EA: no CIK in SEC company_tickers
 fundamentals:EC: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
 fundamentals:ECO: no quarterly XBRL financials in EDGAR companyfacts (annual 20-F/10-K only)
