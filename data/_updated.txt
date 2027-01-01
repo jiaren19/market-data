@@ -1,7 +1,7 @@
 updated_utc: 2026-12-31 22:44:52 UTC
 updated_asia_kuala_lumpur: 2027-01-01 06:44:52 Asia/Kuala_Lumpur
-asia_updated_utc: 2026-12-31 07:22:17 UTC
-asia_updated_asia_kuala_lumpur: 2026-12-31 15:22:17 Asia/Kuala_Lumpur
+asia_updated_utc: 2027-01-01 07:25:58 UTC
+asia_updated_asia_kuala_lumpur: 2027-01-01 15:25:58 Asia/Kuala_Lumpur
 fundamentals_rows: 66995
 fundamentals_symbols_failed: 198
 fundamentals_symbols_ok: 1697
@@ -333,7 +333,7 @@ BSBR 2026-12-31
 BSP 2026-12-31
 BSX 2026-12-31
 BSY 2026-12-31
-BTC-USD 2026-12-31
+BTC-USD 2027-01-01
 BTE 2026-12-31
 BTG 2026-12-31
 BTI 2026-12-31
